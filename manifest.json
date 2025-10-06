@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "firefox-bot-detector-extension",
+  "version": "1.0",
+
+  "description": "Detects bot activity on open tab in Social Media platforms or highlighted places.",
+
+  "icons": {
+    "48": "icons/bot-detector-wizard.png"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["bot-detector-wizard.js"]
+    }
+  ]
+}
