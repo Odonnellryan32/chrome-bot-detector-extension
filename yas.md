@@ -1,4 +1,4 @@
-mermaid
+```mermaid
 graph TB
     Start([WAKE UP AT 3:47 AM]) --> Screm{SCREAM?}
     
